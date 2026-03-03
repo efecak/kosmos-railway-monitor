@@ -1,0 +1,15 @@
+{
+  "name": "kosmos-railway-monitor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kosmos vize randevu takip sistemi",
+  "main": "railway-monitor.mjs",
+  "scripts": {
+    "start": "node railway-monitor.mjs",
+    "dev": "node railway-monitor.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
